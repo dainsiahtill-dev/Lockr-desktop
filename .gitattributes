@@ -1,0 +1,16 @@
+# Enforce LF line endings for source; override Windows autocrlf warnings
+* text=auto eol=lf
+
+# Scripts that need CRLF on Windows
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.zip binary
+*.exe binary

@@ -1,0 +1,27 @@
+/* Aurora global baseline */
+body {
+  font-family: 'Microsoft YaHei', 'Microsoft YaHei UI', 'Segoe UI', system-ui, sans-serif;
+  background: radial-gradient(circle at 20% 20%, rgba(91, 231, 255, 0.12), transparent 35%),
+              radial-gradient(circle at 80% 10%, rgba(179, 136, 255, 0.12), transparent 30%),
+              radial-gradient(circle at 30% 80%, rgba(106, 245, 194, 0.12), transparent 35%),
+              linear-gradient(135deg, #030712 0%, #081123 30%, #0b1832 70%, #060b17 100%);
+  color: #e8f4ff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(91, 231, 255, 0.25);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(179, 136, 255, 0.4);
+}
